@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight } from 'lucide-vue-next'
 import AppContainer from '@/components/layout/AppContainer.vue'
 import { useCategoria } from '@/composables/useCategoria'
 import { categorias } from '@/data/categories'
+import { Badge } from '@/components/ui/badge'
 
 const props = defineProps<{ categoria: string }>()
 
@@ -97,9 +98,10 @@ function nombreDe(slug: string) {
                 <li
                   v-for="h in p.herramientas"
                   :key="h"
-                  class="border border-ink px-2 py-1 font-mono text-xs uppercase"
                 >
-                  {{ h }}
+                   <Badge variant="outline" class="rounded-none border-ink font-mono text-xs uppercase">
+                    {{ h }}
+                  </Badge>
                 </li>
               </ul>
 

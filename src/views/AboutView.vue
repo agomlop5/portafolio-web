@@ -5,6 +5,7 @@ import { ArrowRight } from 'lucide-vue-next'
 import { Button } from '@/components/ui/button'
 import AppContainer from '@/components/layout/AppContainer.vue'
 import SectionRow from '@/components/layout/SectionRow.vue'
+import AsignaturasAcordeon from '@/components/about/AsignaturasAcordeon.vue'
 import {
   perfil,
   estudios,
@@ -13,6 +14,7 @@ import {
   idiomas,
   otrosDatos,
 } from '@/data/about'
+import { asignaturas } from '@/data/formacion'
 
 const fotoRota = ref(false)
 </script>
@@ -79,25 +81,22 @@ const fotoRota = ref(false)
     </section>
 
     <SectionRow numero="01" titulo="Formación">
-      <ul class="space-y-8">
-        <li v-for="e in estudios" :key="e.titulo" class="border-b border-ink/30 pb-8 last:border-b-0">
+      <ul class="space-y-10">
+        <li v-for="e in estudios" :key="e.titulo" class="border-b border-ink/30 pb-10 last:border-b-0">
           <p class="font-mono text-xs uppercase tracking-widest text-ink/60">{{ e.periodo }}</p>
           <h3 class="mt-2 font-display text-2xl uppercase leading-[1.1] md:text-4xl">{{ e.titulo }}</h3>
           <p class="mt-1 font-mono text-sm uppercase tracking-wider">{{ e.centro }}</p>
           <p v-if="e.descripcion" class="mt-4 max-w-2xl font-serif text-lg italic md:text-xl">
             {{ e.descripcion }}
           </p>
-          <RouterLink
-            v-if="e.enlace"
-            :to="e.enlace"
-            class="group mt-5 inline-flex items-center gap-2 border-b-2 border-ink pb-1 font-mono text-sm uppercase hover:text-cobalt focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cobalt"
-          >
-            Ver asignaturas y trabajos
-            <ArrowRight
-              class="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
-              aria-hidden="true"
-            />
-          </RouterLink>
+
+          <div v-if="e.conAsignaturas" class="mt-8">
+            <p class="mb-3 font-mono text-xs uppercase tracking-widest text-ink/60">
+              Asignaturas · pulsa para ver de qué trata cada una
+            </p>
+            <AsignaturasAcordeon :asignaturas="asignaturas" />
+          </div>
+
         </li>
       </ul>
     </SectionRow>

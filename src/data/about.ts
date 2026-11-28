@@ -19,6 +19,7 @@ export interface Estudio {
   periodo: string
   descripcion?: string
   enlace?: string
+  conAsignaturas?: boolean
 }
 
 export const estudios: Estudio[] = [
@@ -29,6 +30,7 @@ export const estudios: Estudio[] = [
     descripcion:
       'Orientado al diseño gráfico y la ilustración: creación y manipulación de imagen digital, narrativa visual y desarrollo proyectual.',
     enlace: '/sobre-mi/formacion',
+    conAsignaturas: true,
   },
   {
     titulo: 'Bachillerato Artístico',

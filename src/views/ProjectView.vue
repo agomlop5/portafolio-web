@@ -9,6 +9,7 @@ import { useCategoria } from '@/composables/useCategoria'
 import { useLightbox } from '@/composables/useLightbox'
 import { categorias } from '@/data/categories'
 import { proyectos, type Figura } from '@/data/projects'
+import { Badge } from '@/components/ui/badge'
 
 const props = defineProps<{ categoria: string; slug: string }>()
 
@@ -119,9 +120,10 @@ function estiloFila(fila: Figura[]) {
               <li
                 v-for="h in proyecto.herramientas"
                 :key="h"
-                class="border border-ink px-2 py-1 font-mono text-xs uppercase"
               >
-                {{ h }}
+                <Badge variant="outline" class="rounded-none border-ink font-mono text-xs uppercase">
+                  {{ h }}
+                </Badge>
               </li>
             </ul>
           </dd>
