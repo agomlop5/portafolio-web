@@ -4,8 +4,7 @@ import { RouterLink } from 'vue-router'
 import { ArrowRight } from 'lucide-vue-next'
 import { Button } from '@/components/ui/button'
 import AppContainer from '@/components/layout/AppContainer.vue'
-import { useDestacados } from '@/composables/useDestacados'
-
+import { useDestacados } from '../../composables/useDestacados'
 const { destacados } = useDestacados()
 const imagenesRotas = reactive<Record<string, boolean>>({})
 
