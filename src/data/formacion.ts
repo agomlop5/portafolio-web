@@ -52,7 +52,7 @@ export const asignaturas: Asignatura[] = [
       'Formación avanzada en comunicación visual, maquetación y pintura digital. Dominio del paquete Adobe (Photoshop, Illustrator, InDesign) para la creación de identidades, cartelería y publicaciones editoriales.',
       'Especialización en preimpresión, narrativa retórica y diseño de campañas, equilibrando la experimentación estética con la funcionalidad técnica en soportes físicos y virtuales.',
     ],
-    proyectos: ['sampler'],
+    proyectos: ['sampler', 'intervals', 'batalla-de-flors'],
   },
   {
     slug: 'teoria-de-la-ilustracion-y-diseno-grafico',
@@ -74,7 +74,7 @@ export const asignaturas: Asignatura[] = [
     descripcion: [
       'Especialización en el desarrollo proyectual con aplicación empresarial. Capacitación en procesos creativos estratégicos, técnicas de persuasión visual y metodologías gráficas para transformar ideas en soluciones profesionales que superan la intuición subjetiva.',
     ],
-    proyectos: [],
+    proyectos: ['certamen-cortos-soria'],
   },
   {
     slug: 'apps-y-arte-multimedia',

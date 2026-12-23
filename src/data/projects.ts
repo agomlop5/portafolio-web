@@ -1,6 +1,10 @@
 import type { CategoriaSlug } from './categories'
 import { detalleJardiBotanic } from './detalles/jardi-botanic'
 import { detalleSampler } from './detalles/sampler'
+import { detalleIntervals } from './detalles/intervals'
+import { detalleBatallaDeFlors } from './detalles/batalla-de-flors'
+import { detalleCertamenCortosSoria } from './detalles/certamen-cortos-soria'
+
 
 export interface Figura {
   src: string
@@ -85,6 +89,53 @@ export const proyectos: Proyecto[] = [
       'Campaña para un festival que cruza sonido, tecnología y performance. El concepto "el sonido como forma" se traduce en mallas y ondas fluidas, con azules y morados y tipografía Poppins.',
     destacado: true,
     detalle: detalleSampler,
+  },
+    {
+    slug: 'intervals',
+    titulo: 'Intervals 2025',
+    anio: 2025,
+    categoria: 'carteleria',
+    contexto: 'Centre del Carme Cultura Contemporània',
+    formato: 'Dos carteles verticales (proporción A3 / 50x70 cm)',
+    herramientas: ['Illustrator', 'Photoshop'], // revisa
+    portada: '/img/proyectos/intervals/cover.webp',
+    imagenes: [],
+    frase:
+      'Dos carteles para un mismo festival: con el mismo sistema, la imagen cambia el mensaje.',
+    resumen:
+      'Dos carteles para Intervals 2025, uno de danza contemporánea y otro de arte digital en la pinacoteca. El mismo sistema tipográfico y de jerarquía, con imágenes que transmiten calma y solemnidad.',
+    detalle: detalleIntervals,
+  },
+  {
+    slug: 'batalla-de-flors',
+    titulo: 'Batalla de Flors 2026',
+    anio: 2025,
+    categoria: 'carteleria',
+    contexto: 'Gran Fira de València',
+    formato: 'Cartel vertical',
+    herramientas: ['Illustrator'], // revisa
+    portada: '/img/proyectos/batalla-de-flors/cover.webp',
+    imagenes: [],
+    frase: 'Propuesta de cartel con una flor abstracta de líneas naranjas sobre fondo púrpura.',
+    resumen:
+      'Propuesta de cartel para la Batalla de Flors: una flor geométrica de líneas naranjas entrelazadas sobre un fondo púrpura, con tipografía robusta de gran escala.',
+    detalle: detalleBatallaDeFlors,
+  },
+  {
+    slug: 'certamen-cortos-soria',
+    titulo: 'Certamen de cortos «Ciudad de Soria»',
+    anio: 2026, // revisa
+    categoria: 'carteleria',
+    contexto: 'XXVIII Certamen Internacional de Cortos',
+    formato: 'Cartel vertical ilustrado',
+    herramientas: ['Illustrator'], // revisa
+    portada: '/img/proyectos/certamen-cortos-soria/cover.webp',
+    imagenes: [],
+    frase:
+      'Un tucán y una jaguar bailan bajo la luz de un proyector en una propuesta de cartel para un certamen de cortometrajes.',
+    resumen:
+      'Propuesta de cartel ilustrado para el XXVIII Certamen Internacional de Cortos «Ciudad de Soria», presentada al concurso.',
+    detalle: detalleCertamenCortosSoria,
   },
   {
     slug: 'althisar',
